@@ -45,14 +45,14 @@ npm install
 
 ### 新增歌曲文章
 
-1. 在 `docs/songs/` 下新建 Markdown 文件，例如 `docs/songs/12_new-song.md`。
-2. 在 `kawapress.config.ts` 的 `songs` 数组中添加一条侧边栏链接：
+1. 在 `docs/songs/` 下新建 Markdown 文件，例如 `docs/songs/12_new-song.md`，页面会自动进入侧边栏。
+2. 如需自定义侧边栏显示文案和顺序，在 `docs/songs/_meta.json` 中追加一项：
 
-```ts
-{ text: '#12 歌手《歌名》', link: '/songs/12_new-song' }
+```json
+{ "type": "file", "name": "12_new-song", "label": "#12 歌手《歌名》" }
 ```
 
-链接写站点路径，不带 `.md` 后缀。
+不需要修改 `kawapress.config.ts`。未写入 `_meta.json` 的新文章会自动排在末尾，并以页面的一级标题作为侧边栏文案。
 
 ### 图片和静态资源
 

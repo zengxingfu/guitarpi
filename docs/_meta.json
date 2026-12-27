@@ -1,0 +1,5 @@
+[
+  { "type": "file", "name": "README", "label": "大家好，我是弹吉他的派" },
+  { "type": "file", "name": "self-learning", "label": "自主学习" },
+  { "type": "dir", "name": "songs", "label": "📅 视频目录" }
+]

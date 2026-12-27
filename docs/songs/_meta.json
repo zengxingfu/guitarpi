@@ -1,0 +1,13 @@
+[
+  { "type": "file", "name": "1_bicycle", "label": "#1 陈奕迅《单车》" },
+  { "type": "file", "name": "2_aka-tombo", "label": "#2 大贯妙子/坂本龙一《红蜻蜓》" },
+  { "type": "file", "name": "3_c-chord", "label": "#3 五月天《你说那 C 和弦就是…》" },
+  { "type": "file", "name": "4_mojito", "label": "#4 周杰伦《Mojito》" },
+  { "type": "file", "name": "5_jonathans-song", "label": "#5 李宗盛《给自己的歌》" },
+  { "type": "file", "name": "6_4ji", "label": "#6 张国荣《春夏秋冬》" },
+  { "type": "file", "name": "7_best-friend", "label": "#7 陈奕迅《最佳损友》" },
+  { "type": "file", "name": "8_darling", "label": "#8 莫文蔚《宝贝》" },
+  { "type": "file", "name": "9_so-love-hurts", "label": "#9 梁咏琪《原来爱情这么伤》" },
+  { "type": "file", "name": "10_unconditional", "label": "#10 陈奕迅《无条件》" },
+  { "type": "file", "name": "11_a-life-I-left-behind", "label": "#11 许茹芸《我留下的一个生活》" }
+]

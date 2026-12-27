@@ -1,19 +1,8 @@
+import analyticsPlugin from '@kawapress/plugin-analytics'
+import commentsPlugin from '@kawapress/plugin-comments'
 import imageZoomPlugin from '@kawapress/plugin-image-zoom'
+import lastUpdatedPlugin from '@kawapress/plugin-last-updated'
 import { nagi } from 'kawapress/nagi'
-
-const songs = [
-  { text: '#1 陈奕迅《单车》', link: '/songs/1_bicycle' },
-  { text: '#2 大贯妙子/坂本龙一《红蜻蜓》', link: '/songs/2_aka-tombo' },
-  { text: '#3 五月天《你说那 C 和弦就是…》', link: '/songs/3_c-chord' },
-  { text: '#4 周杰伦《Mojito》', link: '/songs/4_mojito' },
-  { text: '#5 李宗盛《给自己的歌》', link: '/songs/5_jonathans-song' },
-  { text: '#6 张国荣《春夏秋冬》', link: '/songs/6_4ji' },
-  { text: '#7 陈奕迅《最佳损友》', link: '/songs/7_best-friend' },
-  { text: '#8 莫文蔚《宝贝》', link: '/songs/8_darling' },
-  { text: '#9 梁咏琪《原来爱情这么伤》', link: '/songs/9_so-love-hurts' },
-  { text: '#10 陈奕迅《无条件》', link: '/songs/10_unconditional' },
-  { text: '#11 许茹芸《我留下的一个生活》', link: '/songs/11_a-life-I-left-behind' },
-]
 
 export default nagi({
   title: 'GuitarPi',
@@ -57,19 +46,6 @@ export default nagi({
       { text: '写在前面', link: '/README', activeMatch: '/README' },
       { text: '自主学习', link: '/self-learning', activeMatch: '/self-learning' },
     ],
-    sidebar: [
-      {
-        text: '📍 写在前面',
-        items: [
-          { text: '大家好，我是弹吉他的派', link: '/README' },
-          { text: '自主学习', link: '/self-learning' },
-        ],
-      },
-      {
-        text: '📅 视频目录',
-        items: songs,
-      },
-    ],
     footer: {
       license: 'Guitar Pi © 2020–2026',
       since: 2020,
@@ -84,5 +60,24 @@ export default nagi({
   },
   plugins: [
     imageZoomPlugin(),
+    lastUpdatedPlugin({
+      editLink: {
+        pattern: 'https://github.com/zengxingfu/guitarpi/edit/master/:path',
+        text: '在 GitHub 上编辑此页',
+      },
+    }),
+    commentsPlugin({
+      giscus: {
+        repo: 'zengxingfu/guitarpi',
+        repoId: 'MDEwOlJlcG9zaXRvcnkyNTU0Mjc5MTk=',
+        category: 'General',
+        categoryId: 'DIC_kwDODzmFT84DOf9K',
+      },
+    }),
+    analyticsPlugin({
+      cloudflare: {
+        token: 'e987f5c714884deda1b25c4678b30ce3',
+      },
+    }),
   ],
 })

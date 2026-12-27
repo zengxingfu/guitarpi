@@ -16,7 +16,10 @@
   },
   "license": "MIT",
   "devDependencies": {
+    "@kawapress/plugin-analytics": "^0.1.4",
+    "@kawapress/plugin-comments": "^0.9.1",
     "@kawapress/plugin-image-zoom": "^0.10.0",
+    "@kawapress/plugin-last-updated": "^0.10.1",
     "kawapress": "^0.10.10",
     "wrangler": "^4.177.0"
   }
