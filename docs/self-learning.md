@@ -1,6 +1,6 @@
 # 自主学习
 
-{docsify-updated}
+> 本页是 自主学习 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
 
 ---
 

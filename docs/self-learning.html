@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <style id="kawa-layers">@layer kawa.base, kawa.plugin, kawa.theme;</style>
+<style id="kawa-tokens">@layer kawa.base {
+  :root {
+    color-scheme: light dark;
+    --kawa-c-bg: light-dark(#ffffff, #1b1b1f);
+    --kawa-c-bg-soft: light-dark(#f6f6f7, #202127);
+    --kawa-c-bg-elv: light-dark(#ffffff, #252530);
+    --kawa-c-border: light-dark(#d4d4d8, #3c3c44);
+    --kawa-c-divider: light-dark(#e2e2e3, #2e2e32);
+    --kawa-c-text-1: light-dark(#1c1c1f, #f2f2f3);
+    --kawa-c-text-2: light-dark(#4a4a52, #c3c3c9);
+    --kawa-c-text-3: light-dark(#6e6e78, #8a8a93);
+    --kawa-c-brand: light-dark(#2f5fbf, #7aa2f7);
+    --kawa-c-info: light-dark(#0b6bcb, #4dabf7);
+    --kawa-c-success: light-dark(#0f7b3f, #51cf66);
+    --kawa-c-warning: light-dark(#8a5a00, #f0b429);
+    --kawa-c-danger: light-dark(#b3261e, #ff7b72);
+    --kawa-font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', sans-serif;
+    --kawa-font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+    --kawa-radius: 6px;
+    --kawa-shadow-overlay: 0 12px 32px light-dark(rgb(0 0 0 / 0.12), rgb(0 0 0 / 0.6));
+  }
+  :where(img[width][height]) {
+    height: auto;
+  }
+}</style>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自主学习 | GuitarPi</title>
+<script>(function(){if(location.hash.indexOf('#/')===0){var p=location.hash.slice(2).replace(/\.md$/,'');location.replace('/'+p.replace(/^\/+/, ''));}})()</script>
+<script id="nagi-initial-appearance">(() => {
+  try {
+    const stored = localStorage.getItem("kawapress:appearance")
+    const appearance = stored === 'light' || stored === 'dark' ? stored : null
+    if (!appearance) return
+    const root = document.documentElement
+    root.classList.remove(appearance === 'dark' ? 'light' : 'dark')
+    root.classList.add(appearance)
+  }
+  catch {}
+})()</script>
+<script id="nagi-initial-sidebar-width">(() => {
+  try {
+    const stored = localStorage.getItem("kawapress:nagi:sidebar-width")
+    if (stored === null) return
+    const value = Number(stored)
+    if (!Number.isFinite(value)) return
+    const width = Math.min(17, Math.max(14, value))
+    document.documentElement.style.setProperty("--nagi-sidebar-width", width + 'rem')
+  }
+  catch {}
+})()</script>
+<script id="kawa-platform" data-hid="kawa-platform">(() => {
+  const platform = navigator.userAgentData?.platform || navigator.platform || navigator.userAgent
+  document.documentElement.dataset.kawaPlatform = /Mac|iPhone|iPad|iPod/i.test(platform) ? 'apple' : 'control'
+})()</script>
+<script id="nagi-outline-initial-hash">(() => {
+  const hash = location.hash.split(':~:')[0]
+  if (!hash) {
+    return
+  }
+
+  const normalize = (value) => {
+    try {
+      return decodeURIComponent(value)
+    }
+    catch {
+      return value
+    }
+  }
+
+  const apply = () => {
+    let matchedLink = null
+
+    document.querySelectorAll('.nagi-outline__tree').forEach((tree) => {
+      const links = [...tree.querySelectorAll('.nagi-outline-item__link')]
+      const target = links.find(link => (
+        normalize(link.getAttribute('href') || '') === normalize(hash)
+      ))
+      if (!target) {
+        return
+      }
+
+      links.forEach((link) => {
+        const active = link === target
+        link.classList.toggle('is-active', active)
+        if (active) {
+          link.setAttribute('aria-current', 'location')
+        }
+        else {
+          link.removeAttribute('aria-current')
+        }
+      })
+      matchedLink = target.getAttribute('href')
+    })
+
+    if (matchedLink) {
+      window.__KAWA_NAGI_INITIAL_OUTLINE_LINK__ = matchedLink
+    }
+    return Boolean(matchedLink)
+  }
+
+  if (apply()) {
+    return
+  }
+
+  const observer = new MutationObserver(() => {
+    if (apply()) {
+      observer.disconnect()
+    }
+  })
+  observer.observe(document.documentElement, {
+    childList: true,
+    subtree: true,
+  })
+  addEventListener('DOMContentLoaded', () => {
+    apply()
+    observer.disconnect()
+  }, { once: true })
+})()
+</script>
+<meta name="description" content="今天开始学习一点和声知识吧！">
+<link rel="apple-touch-icon" sizes="57x57" href="/_media/guitarpi.cn/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/_media/guitarpi.cn/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/_media/guitarpi.cn/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/_media/guitarpi.cn/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/_media/guitarpi.cn/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/_media/guitarpi.cn/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/_media/guitarpi.cn/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/_media/guitarpi.cn/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/_media/guitarpi.cn/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/_media/guitarpi.cn/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/_media/guitarpi.cn/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/_media/guitarpi.cn/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/_media/guitarpi.cn/favicon-16x16.png">
+<link rel="manifest" href="/_media/guitarpi.cn/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/_media/guitarpi.cn/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="/assets/app-Cb1cTpjP.css">
+    <link rel="modulepreload" href="/assets/pages-FcEie8NY.js">
+    <meta name="kawapress-pages" content="/assets/pages-FcEie8NY.js">
+    <link rel="modulepreload" href="/assets/app-DijteKYW.js">
+<link rel="modulepreload" href="/assets/pages/self-learning-D4gyjGZV.js">
+  </head>
+  <body>
+    <div id="app"><div class="nagi nagi--doc"><!----><div class="nagi-nav-bar"><!--[--><!--[--><!--]--><!--[--><header class="nagi-nav"><div class="nagi-nav__start"><!--[--><!--[--><!--]--><!--[--><a href="/" class="nagi-nav__title"><img class="nagi-nav__logo nagi-themeable-image" src="/_media/amber.png" alt><span>GuitarPi</span></a><!--]--><!--[--><!--]--><!--]--></div><div class="nagi-nav__end"><nav class="nagi-nav-links nagi-nav-links--bar nagi-nav__links" aria-label="主导航"><!--[--><a href="/" class="nagi-nav-links__link">首页</a><a href="/README" class="nagi-nav-links__link">写在前面</a><a href="/self-learning" class="is-active nagi-nav-links__link" aria-current="page">自主学习</a><!--]--></nav><div class="nagi-nav__controls nagi-nav__controls--desktop"><!--[--><!--[--><!--[--><button type="button" class="kawa-search-button" aria-label="搜索" aria-keyshortcuts="Control+K Meta+K /"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg><span class="kawa-search-button__text">搜索</span><span class="kawa-search-button__keys" aria-hidden="true"><kbd class="kawa-search-button__modifier"><span class="kawa-search-button__command">⌘</span><span class="kawa-search-button__control">Ctrl</span></kbd><kbd>K</kbd></span></button><!----><!--]--><!--]--><!--[--><!----><!----><button type="button" class="nagi-appearance-switch" aria-label="切换明暗模式" title="切换明暗模式"><svg class="nagi-appearance-switch__icon nagi-appearance-switch__sun" aria-hidden="true" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.25"></circle><path d="M10 1.75v1.5M10 16.75v1.5M1.75 10h1.5M16.75 10h1.5M4.17 4.17l1.06 1.06M14.77 14.77l1.06 1.06M15.83 4.17l-1.06 1.06M5.23 14.77l-1.06 1.06"></path></svg><svg class="nagi-appearance-switch__icon nagi-appearance-switch__moon" aria-hidden="true" viewBox="0 0 20 20"><path d="M16.75 12.34A7.25 7.25 0 0 1 7.66 3.25a7.25 7.25 0 1 0 9.09 9.09Z"></path></svg></button><!--[--><a href="https://github.com/zengxingfu/guitarpi" class="nagi-social-link" aria-label="GitHub" title="GitHub" target="_blank" rel="noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a><!--]--><!--]--><!--[--><!--]--><!--]--></div><button type="button" class="nagi-nav__menu" aria-controls="nagi-nav-screen" aria-expanded="false" aria-label="打开导航菜单" title="打开导航菜单"><span class="nagi-nav__menu-icon" aria-hidden="true"><span></span><span></span><span></span></span></button></div></header><!--]--><!--[--><!--]--><!--]--><!----></div><div class="nagi-content"><aside class="nagi-sidebar nagi-sidebar--desktop" aria-label="菜单"><div class="nagi-os-scroll nagi-sidebar__scroll"><div class="nagi-os-scroll__viewport"><!--[--><nav class="nagi-sidebar__nav"><!--[--><!--[--><!--]--><!--[--><ul class="nagi-sidebar__items"><!--[--><!--[--><li class="nagi-sidebar-item nagi-sidebar-item--group"><div class="nagi-sidebar-item__header"><p class="nagi-sidebar-item__text">📍 写在前面</p><!----></div><ul id="v-1" class="nagi-sidebar-item__items" style=""><!--[--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/README" class="nagi-sidebar-item__link">大家好，我是弹吉他的派<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/self-learning" class="is-active nagi-sidebar-item__link" aria-current="page">自主学习<!--[--><!--]--></a></div></li><!--]--><!--]--></ul></li><!--]--><!--[--><li class="nagi-sidebar-item nagi-sidebar-item--group"><div class="nagi-sidebar-item__header"><p class="nagi-sidebar-item__text">📅 视频目录</p><!----></div><ul id="v-2" class="nagi-sidebar-item__items" style=""><!--[--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/1_bicycle" class="nagi-sidebar-item__link">#1 陈奕迅《单车》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/2_aka-tombo" class="nagi-sidebar-item__link">#2 大贯妙子/坂本龙一《红蜻蜓》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/3_c-chord" class="nagi-sidebar-item__link">#3 五月天《你说那 C 和弦就是…》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/4_mojito" class="nagi-sidebar-item__link">#4 周杰伦《Mojito》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/5_jonathans-song" class="nagi-sidebar-item__link">#5 李宗盛《给自己的歌》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/6_4ji" class="nagi-sidebar-item__link">#6 张国荣《春夏秋冬》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/7_best-friend" class="nagi-sidebar-item__link">#7 陈奕迅《最佳损友》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/8_darling" class="nagi-sidebar-item__link">#8 莫文蔚《宝贝》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/9_so-love-hurts" class="nagi-sidebar-item__link">#9 梁咏琪《原来爱情这么伤》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/10_unconditional" class="nagi-sidebar-item__link">#10 陈奕迅《无条件》<!--[--><!--]--></a></div></li><!--]--><!--[--><li class="nagi-sidebar-item"><div class="nagi-sidebar-item__header"><a href="/songs/11_a-life-I-left-behind" class="nagi-sidebar-item__link">#11 许茹芸《我留下的一个生活》<!--[--><!--]--></a></div></li><!--]--><!--]--></ul></li><!--]--><!--]--></ul><!--]--><!--[--><!--]--><!--]--></nav><!--]--></div></div><div class="nagi-sidebar__resizer" role="separator" aria-label="调整侧边栏宽度" aria-orientation="vertical" aria-valuemin="14" aria-valuemax="17" aria-valuenow="17" tabindex="0"></div></aside><!----><!----><main class="nagi-main nagi-main--doc"><div class="nagi-doc-toolbar nagi-doc-toolbar--has-outline"><button class="nagi-doc-toolbar__menu" type="button" aria-controls="nagi-sidebar-drawer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"></path></svg><span>菜单</span></button><button class="nagi-doc-toolbar__outline" type="button" aria-controls="nagi-outline-dropdown" aria-expanded="false"><span>本页目录</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 10 4 4 4-4"></path></svg></button><!----></div><div class="nagi-os-scroll nagi-main__scroll"><div class="nagi-os-scroll__viewport"><!--[--><div class="nagi-main__content"><!----><!--[--><!--[--><!--]--><!--[--><article class="nagi-doc"><!--[--><h1 id="%E8%87%AA%E4%B8%BB%E5%AD%A6%E4%B9%A0" tabindex="-1">自主学习 <a class="header-anchor" href="#%E8%87%AA%E4%B8%BB%E5%AD%A6%E4%B9%A0">#</a></h1><!--[--><!--[--><!----><!--]--><!--[--><!--]--><!--[--><div class="kawa-llms-actions" role="group" aria-label="Markdown 操作"><div class="kawa-llms-actions__group"><button class="kawa-llms-actions__button kawa-llms-actions__button--primary" type="button" aria-busy="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 8h11v11H8z"></path><path d="M5 16H3V3h13v2"></path></svg><span>复制页面 Markdown</span></button><button class="kawa-llms-actions__button kawa-llms-actions__button--toggle" type="button" aria-label="更多 Markdown 操作" aria-controls="kawa-llms-actions-menu" aria-expanded="false"><svg class="kawa-llms-actions__chevron" aria-hidden="true" viewBox="0 0 24 24"><path d="m7 9.5 5 5 5-5"></path></svg></button></div><!----></div><!--]--><!--]--><hr><p>当你遇到一首爱到不能自已的歌曲，也许我没有听过，不必着急催更，我非常鼓励你通过自主学习去解决你所困惑的问题，我想这比我做一期节目来得更有意义。于此，我根据自己的学习经历，做一些推荐，仅供参考，请按需进行学习。</p><h2 id="%E9%9F%B3%E4%B9%90%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80" tabindex="-1">音乐理论基础 <a class="header-anchor" href="#%E9%9F%B3%E4%B9%90%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80">#</a></h2><blockquote><p>中等音乐学校编写的“基本乐理”试用教材，书中重点介绍了五线谱的乐理知识，全书共分十五章，包括音律、记谱法、调式、音程、和弦、节奏、节拍、音乐的速度与力量、转调、移调、装饰音和旋律的知识。</p></blockquote><p><img src="https://ae01.alicdn.com/kf/U1b1a01ccc8bf476cb378dd06d7ee84994.jpg" alt="《音乐理论基础》" data-kawa-zoom="" role="button" tabindex="0" aria-label="放大图片：《音乐理论基础》"></p><p>相信李重光教授编写的这本乐理教材，诸位学习音乐的朋友已是再熟悉不过了。</p><h2 id="%E5%92%8C%E5%A3%B0%E5%AD%A6%E6%95%99%E7%A8%8B" tabindex="-1">和声学教程 <a class="header-anchor" href="#%E5%92%8C%E5%A3%B0%E5%AD%A6%E6%95%99%E7%A8%8B">#</a></h2><blockquote><p>把传统和声归纳得科学、缜密、井然有序；阐述得合理透彻、丝丝入扣，为这一门音乐科学建立了一个完整的逻辑体系。</p></blockquote><p><img src="https://ae01.alicdn.com/kf/Ued840d92dabe4653ba65161e0e9f7c50e.jpg" alt="《和声学教程》" data-kawa-zoom="" role="button" tabindex="0" aria-label="放大图片：《和声学教程》"></p><p>我清楚地记得，那天我在长沙市新华书店第一次翻开这本书的兴奋和喜悦。和弦功能体系、终止式、调式……我想你会需要这本书的。</p><h2 id="%E5%A5%BD%E5%92%8C%E5%BC%A6" tabindex="-1">好和弦 <a class="header-anchor" href="#%E5%A5%BD%E5%92%8C%E5%BC%A6">#</a></h2><p><a href="http://nicechord.com/" target="_blank" rel="noreferrer">「好和弦」的官方網站</a></p><blockquote><p>好和弦（NiceChord.com）是由台灣鋼琴家／作曲家官大為（Wiwi Kuan）建置的作曲、編曲、即興和電腦音樂的 YouTube 教學頻道。我的目標是把以前只有在專業音樂科系才能學到的音樂理論，用淺顯易懂的方式免費提供給所有人。</p></blockquote><p>官大为老师的<code>好和弦</code>系列是非常值得一看的乐理学习视频，<code>Guitar Pi</code> 在很大程度上受到<code>好和弦</code>节目的启发，因此我将继续秉持免费、开放的精神，频道节目与所有人分享。</p><h2 id="coursera%3A-musicianship-specialization" tabindex="-1">Coursera: Musicianship Specialization <a class="header-anchor" href="#coursera%3A-musicianship-specialization">#</a></h2><blockquote><p>Develop your skills as a musician. Deepen your understanding of music theory to develop your skills as a musician.</p></blockquote><p>推荐由 Berklee College of Music 提供的<a href="https://www.coursera.org/specializations/musicianship-specialization" target="_blank" rel="noreferrer">音乐技巧开发 专项课程</a>，如果你不需要 Coursera 证书，那么它是完全免费的。</p><h2 id="jazz-piano-lessons" tabindex="-1">Jazz Piano Lessons <a class="header-anchor" href="#jazz-piano-lessons">#</a></h2><p><a href="http://www.thejazzpianosite.com/" target="_blank" rel="noreferrer">thejazzpianosite</a></p><p>如果你喜欢爵士，你会发现 <code>thejazzpianosite</code> 是一座宝库。</p><h2 id="wikipedia" tabindex="-1">Wikipedia <a class="header-anchor" href="#wikipedia">#</a></h2><p><a href="https://www.wikipedia.org/" target="_blank" rel="noreferrer">https://www.wikipedia.org/</a></p><!--]--></article><nav class="nagi-doc-navigation"><a class="nagi-doc-navigation__link nagi-doc-navigation__link--previous" href="/README"><span class="nagi-doc-navigation__label">上一篇</span><span class="nagi-doc-navigation__title">大家好，我是弹吉他的派</span></a><a class="nagi-doc-navigation__link nagi-doc-navigation__link--next" href="/songs/1_bicycle"><span class="nagi-doc-navigation__label">下一篇</span><span class="nagi-doc-navigation__title">#1 陈奕迅《单车》</span></a></nav><!--]--><!--[--><!--]--><!--]--></div><!--]--></div></div></main><!--[--><aside id="nagi-outline-aside-panel" class="nagi-outline-aside" style=""><button class="nagi-outline-aside__toggle nagi-outline-aside__toggle--collapse" type="button" aria-controls="nagi-outline-aside-panel" aria-expanded="true" aria-label="收起本页目录" title="收起本页目录"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></button><div class="nagi-os-scroll nagi-outline-aside__scroll"><div class="nagi-os-scroll__viewport"><!--[--><!--[--><!--[--><!--]--><!--[--><nav class="nagi-outline" aria-label="本页目录"><p class="nagi-outline__title">本页目录</p><div class="nagi-outline__tree"><ul class="nagi-outline__items"><!--[--><li class="nagi-outline-item"><a href="#%E9%9F%B3%E4%B9%90%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80" class="is-active nagi-outline-item__link" aria-current="location">音乐理论基础</a><!----></li><li class="nagi-outline-item"><a href="#%E5%92%8C%E5%A3%B0%E5%AD%A6%E6%95%99%E7%A8%8B" class="nagi-outline-item__link">和声学教程</a><!----></li><li class="nagi-outline-item"><a href="#%E5%A5%BD%E5%92%8C%E5%BC%A6" class="nagi-outline-item__link">好和弦</a><!----></li><li class="nagi-outline-item"><a href="#coursera%3A-musicianship-specialization" class="nagi-outline-item__link">Coursera: Musicianship Specialization</a><!----></li><li class="nagi-outline-item"><a href="#jazz-piano-lessons" class="nagi-outline-item__link">Jazz Piano Lessons</a><!----></li><li class="nagi-outline-item"><a href="#wikipedia" class="nagi-outline-item__link">Wikipedia</a><!----></li><!--]--></ul></div></nav><!--]--><!--[--><!--]--><!--]--><!--]--></div></div></aside><!----><!--]--></div></div></div>
+    <script type="module" src="/assets/entry-client-kto_YidD.js"></script>
+  </body>
+</html>

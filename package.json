@@ -1,0 +1,22 @@
+{
+  "name": "guitarpi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guitar Pi 官网文档站",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "kawapress dev",
+    "docs:build": "kawapress build",
+    "docs:preview": "kawapress preview",
+    "build:pages": "npm run docs:build && node scripts/publish-docs.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zengxingfu/guitarpi.git"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@kawapress/plugin-image-zoom": "^0.10.0",
+    "kawapress": "^0.10.10"
+  }
+}

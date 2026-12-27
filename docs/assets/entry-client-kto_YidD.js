@@ -1,0 +1,1 @@
+import{c as e,n,o}from"./app-DijteKYW.js";(async function(){let r=e(),{app:i,start:a,adoptRequestedUrl:t,startWebMcp:s}=await n({head:r,pages:o});await a(),i.mount(`#app`),await t(),s()})();

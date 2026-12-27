@@ -1,8 +1,8 @@
 # 周杰伦是如何玩转 2-5-1 和弦进行的？
 
-—— 最新单曲《Mojito》和弦素描
+> 本页是 周杰伦是如何玩转 2-5-1 和弦进行的？ 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
 
-{docsify-updated}
+—— 最新单曲《Mojito》和弦素描
 
 ---
 

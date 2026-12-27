@@ -1,8 +1,8 @@
 # 什么是五月天歌词里的“高级和弦”？
 
-—— GuitarPi 分析五月天《你说那 C 和弦就是…》
+> 本页是 什么是五月天歌词里的“高级和弦”？ 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
 
-{docsify-updated}
+—— GuitarPi 分析五月天《你说那 C 和弦就是…》
 
 ---
 

@@ -1,8 +1,8 @@
 # 卡农和弦听腻了？试试半音下行让你的和声更有趣
 
-—— GuitarPi 分析陈奕迅《单车》
+> 本页是 卡农和弦听腻了？试试半音下行让你的和声更有趣 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
 
-{docsify-updated}
+—— GuitarPi 分析陈奕迅《单车》
 
 ---
 

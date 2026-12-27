@@ -1,0 +1,1 @@
+import{s as e}from"./app-DijteKYW.js";var t=(await import(e())).webMcpPageList,n=t?(await import(t)).pageList:[];export{n as pageList};
