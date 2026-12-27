@@ -1,7 +1,5 @@
 # 没想好取一个什么标题
 
-> 本页是 没想好取一个什么标题 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
-
 —— GuitarPi 分析莫文蔚《宝贝》
 
 ---

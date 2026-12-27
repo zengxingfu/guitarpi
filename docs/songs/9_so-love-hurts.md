@@ -1,7 +1,5 @@
 # 你曾住在我心上 现在空了一个地方
 
-> 本页是 你曾住在我心上 现在空了一个地方 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
-
 —— GuitarPi 分析梁咏琪《原来爱情这么伤》
 
 ---

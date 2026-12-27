@@ -1,7 +1,5 @@
 # 生命的谜底谁能知道藏在哪里
 
-> 本页是 生命的谜底谁能知道藏在哪里 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
-
 —— GuitarPi 分析许茹芸《我留下的一个生活》
 
 ---

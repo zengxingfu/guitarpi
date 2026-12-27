@@ -1,2 +1,0 @@
-export default {"/":"C1iipkxJ","/README":"ChQcon_2","/self-learning":"D4gyjGZV","/songs/1_bicycle":"MwS6JapO","/songs/10_unconditional":"PfeARlkx","/songs/11_a-life-I-left-behind":"CUwbWN9S","/songs/2_aka-tombo":"BmVOzh8u","/songs/3_c-chord":"9YXwAvql","/songs/4_mojito":"CUzmnX-_","/songs/5_jonathans-song":"DFbzqe0f","/songs/6_4ji":"Dr-V0exu","/songs/7_best-friend":"CMjLOxsW","/songs/8_darling":"Bs6G68pt","/songs/9_so-love-hurts":"CFE0TEIp"}
-export const webMcpPageList = "/assets/webmcp-pages-hb_yFuHI.js"

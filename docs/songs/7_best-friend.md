@@ -1,7 +1,5 @@
 # Line Clichés 陈词滥调中的斜线
 
-> 本页是 Line Clichés 陈词滥调中的斜线 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
-
 —— GuitarPi 分析陈奕迅《最佳损友》
 
 ---

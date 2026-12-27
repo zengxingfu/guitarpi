@@ -1,7 +1,5 @@
 # “想得却不可得 你奈人生何”——如何优雅地转调？
 
-> 本页是 “想得却不可得 你奈人生何”——如何优雅地转调？ 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
-
 —— GuitarPi 分析李宗盛《给自己的歌》
 
 ---

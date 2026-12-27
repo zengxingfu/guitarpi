@@ -1,7 +1,5 @@
 # 坂本龙一是如何使用和弦的？
 
-> 本页是 坂本龙一是如何使用和弦的？ 的 Markdown 正文。站点索引见 [llms.txt](/llms.txt)，完整文档见 [llms-full.txt](/llms-full.txt)。
-
 —— GuitarPi 分析大贯妙子/坂本龙一《红蜻蜓》（赤とんぼ）
 
 ---

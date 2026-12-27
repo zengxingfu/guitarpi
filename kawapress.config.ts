@@ -18,7 +18,7 @@ const songs = [
 export default nagi({
   title: 'GuitarPi',
   description: '今天开始学习一点和声知识吧！',
-  srcDir: 'site',
+  srcDir: 'docs',
   locales: {
     root: {
       label: '简体中文',
