@@ -5,9 +5,6 @@ hero:
   name: GuitarPi
   text: 你说那 C 和弦就是 Do Mi So
   tagline: 💡 Music first, then theory.
-  image:
-    src: /_media/amber.png
-    alt: GuitarPi
   actions:
     - theme: brand
       text: 开始阅读
